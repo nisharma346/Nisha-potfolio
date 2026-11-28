@@ -336,12 +336,7 @@ export default async function Home() {
               description="A little introduction to my background and interests."
               id="about-title"
             />
-            <p className="portfolio-about-summary">
-              As a BCA student at Shobhit University, I enjoy building
-              real-world web applications that solve practical problems, from
-              healthcare and e-commerce platforms to dynamic portfolio systems,
-              while continuously growing as a full-stack developer.
-            </p>
+
           </div>
           <div className="portfolio-about-copy">
             {aboutUnavailable && (
