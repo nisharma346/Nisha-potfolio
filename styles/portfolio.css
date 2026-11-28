@@ -316,6 +316,19 @@
   background: var(--portfolio-white);
 }
 
+.portfolio-accomplishments-section,
+.portfolio-contact-section {
+  padding-block: 56px;
+}
+
+.portfolio-section-panel {
+  padding: clamp(24px, 4vw, 44px);
+  border: 1px solid var(--portfolio-line);
+  border-radius: 18px;
+  background: var(--portfolio-white);
+  box-shadow: 0 10px 28px rgba(16, 28, 58, 0.06);
+}
+
 .portfolio-section-tint {
   background: var(--portfolio-gray);
 }
@@ -1263,6 +1276,16 @@
 
   .portfolio-section {
     padding: 60px 0;
+  }
+
+  .portfolio-accomplishments-section,
+  .portfolio-contact-section {
+    padding-block: 36px;
+  }
+
+  .portfolio-section-panel {
+    padding: 18px;
+    border-radius: 14px;
   }
 
   .portfolio-section-heading {

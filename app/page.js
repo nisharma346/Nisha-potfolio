@@ -647,11 +647,11 @@ export default async function Home() {
 
       {(metrics.length > 0 || certifications.length > 0) && (
         <section
-          className="portfolio-section portfolio-section-tint"
+          className="portfolio-section portfolio-section-tint portfolio-accomplishments-section"
           id="accomplishments"
           aria-labelledby="accomplishments-title"
         >
-          <div className="portfolio-container">
+          <div className="portfolio-container portfolio-section-panel">
             <SectionHeading
               number={nextSectionNumber()}
               eyebrow="MILESTONES & ACHIEVEMENTS"
@@ -774,7 +774,7 @@ export default async function Home() {
         id="contact"
         aria-labelledby="contact-title"
       >
-        <div className="portfolio-container">
+        <div className="portfolio-container portfolio-section-panel">
           <SectionHeading
             number={nextSectionNumber()}
             eyebrow="GET IN TOUCH"
